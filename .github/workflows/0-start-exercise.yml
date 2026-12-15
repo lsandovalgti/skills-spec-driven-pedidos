@@ -21,7 +21,7 @@ jobs:
     uses: skills/exercise-toolkit/.github/workflows/start-exercise.yml@v0.8.1
     with:
       exercise-title: "Spec-Driven Development con Claude Code"
-      intro-message: "Hoy no vas a pedirle código al agente: vas a decidir el **qué** (spec), aprobar el **cómo** (plan) y firmar el diff. Cada paso se valida solo con GitHub Actions."
+      intro-message: "Hoy no vas a pedirle código al agente. Vas a decidir el **qué** (spec), aprobar el **cómo** (plan) y firmar el diff. Cada paso se valida solo con GitHub Actions."
 
   post_next_step_content:
     name: Post next step content
