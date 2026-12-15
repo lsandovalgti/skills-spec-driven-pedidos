@@ -4,9 +4,26 @@ Taller práctico · Unidades 1 y 2 · «Mi primera feature guiada por spec». Es
 
 ## Cómo empezar
 
-1. Pulsa **Use this template** → *Create a new repository* (público, en tu usuario).
-2. Espera ~20 s: el workflow *Step 0* crea el issue con el Paso 1 y activa el resto.
-3. Trabaja en la rama `hu-01-listar-pedidos` y haz push; cada push dispara la validación del paso activo.
+Copia el ejercicio a tu cuenta, dale **unos 20 segundos** al bot para preparar el Paso 1 y **actualiza la página**.
+
+[![](https://img.shields.io/badge/Copiar%20ejercicio-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/new?template_owner=lsandovalgti&template_name=skills-spec-driven-pedidos&owner=%40me&name=skills-spec-driven-pedidos&description=Spec-Driven+Development+con+Claude+Code&visibility=public)
+
+Después, trabaja en la rama `hu-01-listar-pedidos` y haz push: cada push dispara la validación del paso activo en la pestaña **Actions**, y el bot responde en el issue.
+
+<details>
+<summary>¿Tienes problemas? 🤷</summary><br/>
+
+Al copiar el ejercicio te recomendamos:
+
+- Como propietario, elige tu cuenta personal.
+- Crea un repositorio **público**, porque los privados consumen minutos de Actions.
+
+Si el ejercicio no está listo en 20 segundos, revisa la pestaña [Actions](../../actions):
+
+- Comprueba si hay un trabajo en ejecución. A veces solo tarda un poco más.
+- Si aparece un trabajo fallido, avisa al instructor.
+
+</details>
 
 ## Los 5 pasos
 
